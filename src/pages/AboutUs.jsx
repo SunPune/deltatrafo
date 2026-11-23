@@ -1,6 +1,6 @@
 import React, { useEffect, useRef, useState } from "react";
 
-import usePageMeta from "../hooks/usePageMeta";
+import { Helmet } from "react-helmet-async";
 
 import TopBar from "../components/TopBar";
 import Header from "../components/Header";
@@ -21,11 +21,6 @@ const AboutSection = ({
   imageLeft = false,
   parentClass,
 }) => {
-
-  usePageMeta(
-    "About Us | Delta Trafo",
-    "Delta Trafo specializes in manufacturing transformer insulation parts and accessories, including insulation boards, cylinders, rings and blocks, customized to drawings and specifications."
-  );
 
   const sectionRef = useRef(null); 
   const [isVisible, setIsVisible] = useState(false);
@@ -122,6 +117,39 @@ const AboutSection = ({
 
     return (
     <>
+      <Helmet>
+        <title>About Delta Trafo | Transformer Insulation Manufacturer</title>
+
+        <meta
+          name="description"
+          content="Learn about Delta Trafo, a specialized manufacturer of transformer insulation parts and accessories. Discover our manufacturing expertise, quality commitment and customer-focused approach."
+        />
+
+        <meta
+          name="keywords"
+          content="About Delta Trafo, Transformer Insulation Manufacturer, Manufacturing Expertise"
+        />
+
+        <meta property="og:title" content="About Delta Trafo | Transformer Insulation Manufacturer" />
+
+        <meta
+          property="og:description"
+          content="Learn about Delta Trafo, a specialized manufacturer of transformer insulation parts and accessories. Discover our manufacturing expertise, quality commitment and customer-focused approach."
+        />
+
+        <meta property="og:type" content="website" />
+
+        <meta
+          property="og:url"
+          content="https://deltatrafom.com/about-us"
+        />
+
+        <link
+          rel="canonical"
+          href="https://deltatrafom.com/about-us"
+        />
+      </Helmet>
+
       <TopBar />
 
       <Header />

@@ -1,5 +1,5 @@
 import React, { useEffect, useRef, useState } from "react";
-import usePageMeta from "../hooks/usePageMeta";
+import { Helmet } from "react-helmet-async";
 
 import TopBar from "../components/TopBar";
 import Header from "../components/Header";
@@ -14,11 +14,6 @@ import "./CapabilitiesQuality.css";
 import "../components/Certifications.css";
 
 const ManufacturingProcess = () => {
-
-  usePageMeta(
-    "Capabilities & Quality | Delta Trafo",
-    "Delta Trafo specializes in manufacturing transformer insulation parts and accessories, including insulation boards, cylinders, rings and blocks, customized to drawings and specifications."
-  );
 
   const cards = [
   {
@@ -297,6 +292,39 @@ const industries = [
 
     return (
     <>
+      <Helmet>
+        <title>Manufacturing Capabilities & Quality | Delta Trafo</title>
+
+        <meta
+          name="description"
+          content="Explore Delta Trafo's manufacturing capabilities, customized production processes and quality control practices. We focus on precision, material selection and reliable transformer insulation components."
+        />
+
+        <meta
+          name="keywords"
+          content="Manufacturing Capabilities, Quality Control, Customized Transformer Components"
+        />
+
+        <meta property="og:title" content="Manufacturing Capabilities & Quality | Delta Trafo" />
+
+        <meta
+          property="og:description"
+          content="Explore Delta Trafo's manufacturing capabilities, customized production processes and quality control practices. We focus on precision, material selection and reliable transformer insulation components."
+        />
+
+        <meta property="og:type" content="website" />
+
+        <meta
+          property="og:url"
+          content="https://deltatrafom.com/capabilities-quality"
+        />
+
+        <link
+          rel="canonical"
+          href="https://deltatrafom.com/capabilities-quality"
+        />
+      </Helmet>
+
       <TopBar />
 
       <Header />

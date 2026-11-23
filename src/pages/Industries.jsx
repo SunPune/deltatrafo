@@ -1,5 +1,5 @@
 import React, { useEffect, useRef, useState } from "react";
-import usePageMeta from "../hooks/usePageMeta";
+import { Helmet } from "react-helmet-async";
 
 import TopBar from "../components/TopBar";
 import Header from "../components/Header";
@@ -51,11 +51,6 @@ const industries1 = [
 
 const ManufacturingProcess = () => {
 
-  usePageMeta(
-    "Industries & Applications | Delta Trafo",
-    "Delta Trafo specializes in manufacturing transformer insulation parts and accessories, including insulation boards, cylinders, rings and blocks, customized to drawings and specifications."
-  );
-
   const [industriesData, setIndustriesData] = useState(null);
     
     useEffect(() => {
@@ -105,6 +100,39 @@ const ManufacturingProcess = () => {
 
     return (
     <>
+      <Helmet>
+        <title>Industries We Serve | Delta Trafo</title>
+
+        <meta
+          name="description"
+          content="Discover the industries served by Delta Trafo through specialized transformer insulation parts and electrical insulation components for diverse industrial applications."
+        />
+
+        <meta
+          name="keywords"
+          content="Transformer Industry, Electrical Industry, Industrial Insulation Components"
+        />
+
+        <meta property="og:title" content="Industries We Serve | Delta Trafo" />
+
+        <meta
+          property="og:description"
+          content="Discover the industries served by Delta Trafo through specialized transformer insulation parts and electrical insulation components for diverse industrial applications."
+        />
+
+        <meta property="og:type" content="website" />
+
+        <meta
+          property="og:url"
+          content="https://deltatrafom.com/industries"
+        />
+
+        <link
+          rel="canonical"
+          href="https://deltatrafom.com/industries"
+        />
+      </Helmet>
+
       <TopBar />
 
       <Header />

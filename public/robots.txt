@@ -1,0 +1,13 @@
+
+User-agent: *
+Allow: /
+
+# Block admin pages
+Disallow: /admin
+Disallow: /admin/
+
+# Block API endpoints
+Disallow: /api/
+
+# Sitemap location
+Sitemap: https://deltatrafom.com/sitemap.xml

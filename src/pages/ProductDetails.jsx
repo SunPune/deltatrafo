@@ -1,5 +1,5 @@
 import React, { useEffect, useRef, useState } from "react";
-import usePageMeta from "../hooks/usePageMeta";
+import { Helmet } from "react-helmet-async";
 
 import { Link, useParams } from "react-router-dom";
 
@@ -13,11 +13,6 @@ import "./ProductDetails.css";
 const API_URL = "/api/products";
 
 function ProductDetails() {
-
-  usePageMeta(
-    "Products | Delta Trafo",
-    "Delta Trafo specializes in manufacturing transformer insulation parts and accessories, including insulation boards, cylinders, rings and blocks, customized to drawings and specifications."
-  );
 
   const [products, setProducts] = useState([]);
     const [loading, setLoading] = useState(true);
@@ -91,6 +86,39 @@ function ProductDetails() {
 
   return (
     <>
+      <Helmet>
+        <title>{product.name} for Transformers | Delta Trafo</title>
+
+        <meta
+          name="description"
+          content="Explore Delta Trafo's {product.name}, manufactured for transformer insulation applications. Discover product features, specifications and customized manufacturing options."
+        />
+
+        <meta
+          name="keywords"
+          content="Individual product name, Transformer Insulation, Product Specifications"
+        />
+
+        <meta property="og:title" content="{product.name} for Transformers | Delta Trafo" />
+
+        <meta
+          property="og:description"
+          content="Explore Delta Trafo's {product.name}, manufactured for transformer insulation applications. Discover product features, specifications and customized manufacturing options."
+        />
+
+        <meta property="og:type" content="website" />
+
+        <meta
+          property="og:url"
+          content={`https://deltatrafom.com/products/${product.slug}`}
+        />
+
+        <link
+          rel="canonical"
+          href={`https://deltatrafom.com/products/${product.slug}`}
+        />
+      </Helmet>
+
       <TopBar />
 
       <Header />
