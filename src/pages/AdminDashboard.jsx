@@ -615,7 +615,7 @@ const deleteFeature = (index) => {
           </div>
 
           <ImageField
-            label="Featured about us Page Image (16:9 Aspect Ratio)"
+            label="Featured about us Page Image (3:1 Aspect Ratio)"
             value={homeData.about?.featuredImage}
             busy={busy}
             onUpload={uploadImage}
@@ -623,12 +623,23 @@ const deleteFeature = (index) => {
           />
 
           <ImageField
-            label="Mobile Featured about us Page Image (16:9 Aspect Ratio)"
+            label="Mobile Featured about us Page Image (2:3 Aspect Ratio)"
             value={homeData.about?.mob_featuredImage}
             busy={busy}
             onUpload={uploadImage}
             onChange={(url) => updateAbout("mob_featuredImage", url)}
           />
+
+          <div className="admin-checkbox">
+            <input
+              type="checkbox"
+              checked={!!homeData.about?.showText}
+              onChange={(event) =>
+                updateAbout("showText", event.target.checked)
+              }
+            />
+            <label>Show title and description only on home page</label>
+          </div>
 
         </section>
 
@@ -662,7 +673,7 @@ const deleteFeature = (index) => {
           </div>
 
           <ImageField
-            label="Products Section Image (16:9 Aspect Ratio)"
+            label="Products Section Image (3:2 Aspect Ratio)"
             value={homeData.products?.image}
             busy={busy}
             onUpload={uploadImage}
@@ -712,6 +723,18 @@ const deleteFeature = (index) => {
               }
             />
           </div>
+
+          <div className="admin-checkbox">
+            <input
+              type="checkbox"
+              checked={!!homeData.products?.showText}
+              onChange={(event) =>
+                updateProducts("showText", event.target.checked)
+              }
+            />
+            <label>Show title and description only on home page</label>
+          </div>
+
         </section>
 
 
@@ -745,7 +768,7 @@ const deleteFeature = (index) => {
           </div>
 
           <ImageField
-            label="Capabilities & Quality Image (16:9 Aspect Ratio)"
+            label="Capabilities & Quality Image (3:1 Aspect Ratio)"
             value={homeData.capabilities_quality?.image}
             busy={busy}
             onUpload={uploadImage}
@@ -769,6 +792,17 @@ const deleteFeature = (index) => {
                 updateCapabilitiesQuality("description", event.target.value)
               }
             />
+          </div>
+
+          <div className="admin-checkbox">
+            <input
+              type="checkbox"
+              checked={!!homeData.capabilities_quality?.showText}
+              onChange={(event) =>
+                updateCapabilitiesQuality("showText", event.target.checked)
+              }
+            />
+            <label>Show title and description only on home page</label>
           </div>
 
         </section>
@@ -803,7 +837,7 @@ const deleteFeature = (index) => {
           </div>
 
           <ImageField
-            label="Industries Image (16:9 Aspect Ratio)"
+            label="Industries Image (3:1 Aspect Ratio)"
             value={homeData.industries?.image}
             busy={busy}
             onUpload={uploadImage}
@@ -827,6 +861,17 @@ const deleteFeature = (index) => {
                 updateIndustries("description", event.target.value)
               }
             />
+          </div>
+
+          <div className="admin-checkbox">
+            <input
+              type="checkbox"
+              checked={!!homeData.industries?.showText}
+              onChange={(event) =>
+                updateIndustries("showText", event.target.checked)
+              }
+            />
+            <label>Show title and description only on home page</label>
           </div>
 
         </section>
@@ -861,7 +906,7 @@ const deleteFeature = (index) => {
           </div>
 
           <ImageField
-            label="Contact Us Image(16:9 Aspect Ratio)"
+            label="Contact Us Image(3:1 Aspect Ratio)"
             value={homeData.contact?.image}
             busy={busy}
             onUpload={uploadImage}
@@ -885,6 +930,17 @@ const deleteFeature = (index) => {
                 updateContact("description", event.target.value)
               }
             />
+          </div>
+
+          <div className="admin-checkbox">
+            <input
+              type="checkbox"
+              checked={!!homeData.contact?.showText}
+              onChange={(event) =>
+                updateContact("showText", event.target.checked)
+              }
+            />
+            <label>Show title and description only on home page</label>
           </div>
 
         </section>

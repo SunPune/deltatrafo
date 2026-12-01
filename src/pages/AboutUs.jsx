@@ -155,10 +155,11 @@ const AboutSection = ({
       <Header />
 
       <main className="about-page">
-
+        {aboutData && (
         <section className="heading-section" style={style}>
           <div className="heading-overlay"></div>
 
+          {!aboutData?.showText && (
           <div className="heading-content">
             <h1>{aboutData?.title}</h1>
             <h2>{aboutData?.subtitle}</h2>
@@ -166,7 +167,9 @@ const AboutSection = ({
               {aboutData?.description}
             </p>
           </div>
+          )}
         </section>
+        )}
         {/* Section 1 Left Text - Right Image */}
         <AboutSection parentClass="company-overview" title="Company Overview" description="Delta Trafo Manufacturer is a specialized manufacturing company focused on the production and supply of transformer insulation parts and components for the electrical and transformer industry. With 30 years of experience in the transformer industry, our focus is on manufacturing reliable, accurately manufactured and application-oriented insulation components that support transformer assembly and electrical insulation requirements." image="/images/company-overview2.jpg" imageAlt="Company Overview" imageLeft={false} />
         {/* Section 2 Left Image - Right Text */}

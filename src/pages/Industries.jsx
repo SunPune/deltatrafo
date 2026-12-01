@@ -142,6 +142,7 @@ const ManufacturingProcess = () => {
         <section className="heading-section" style={style}>
           <div className="heading-overlay"></div>
 
+          {!industriesData?.showText && (
           <div className="heading-content">
             <h1>{industriesData?.title}</h1>
             <h2>{industriesData?.subtitle}</h2>
@@ -149,6 +150,7 @@ const ManufacturingProcess = () => {
               {industriesData?.description}
             </p>
           </div>
+          )}
         </section>
 
 

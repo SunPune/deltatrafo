@@ -1852,3 +1852,28 @@ a {
 
   
 }
+
+.admin-save-area {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  padding: 15px 25px;
+  background: #fff;
+  border-top: 1px solid #ddd;
+  display: flex;
+  justify-content: flex-end;
+  z-index: 999;
+  box-sizing: border-box;
+  box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.admin-save-button {
+  background: #EB7113;
+  color: #fff;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 15px;
+}

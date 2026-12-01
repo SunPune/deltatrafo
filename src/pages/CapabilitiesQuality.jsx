@@ -334,6 +334,7 @@ const industries = [
         <section className="heading-section" style={style}>
           <div className="heading-overlay"></div>
 
+          {!capabilitiesQualityData?.showText && (
           <div className="heading-content">
             <h1>{capabilitiesQualityData?.title}</h1>
             <h2>{capabilitiesQualityData?.subtitle}</h2>
@@ -341,6 +342,7 @@ const industries = [
               {capabilitiesQualityData?.description}
             </p>
           </div>
+          )}
         </section>
 
         <section className="why-us">

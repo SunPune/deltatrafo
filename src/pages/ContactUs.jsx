@@ -121,6 +121,7 @@ const ContactUs = () => {
         <section className="heading-section" style={style}>
           <div className="heading-overlay"></div>
 
+          {!aboutData?.showText && (
           <div className="heading-content">
             <h1>{aboutData?.title || ""}</h1>
             <h2>{aboutData?.subtitle || ""}</h2>
@@ -128,6 +129,7 @@ const ContactUs = () => {
               {aboutData?.description || ""}
             </p>
           </div>
+          )}
         </section>
 
         <section ref={sectionRef} className={`contact-section ${isVisible ? "show" : ""}`}>

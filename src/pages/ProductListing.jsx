@@ -319,6 +319,7 @@ const ProductListing = () => {
         <section className="heading-section" style={style}>
           <div className="heading-overlay"></div>
 
+          {!productData?.showText && (
           <div className="heading-content">
             <h1>{productData?.title || ""}</h1>
             <h2>{productData?.subtitle || ""}</h2>
@@ -328,6 +329,7 @@ const ProductListing = () => {
               </p>
             )}
           </div>
+          )}
         </section>
 
         {/* Product Grid */}
